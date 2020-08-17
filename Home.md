@@ -2,3 +2,4 @@
 ## Here, we'll plan out the Eating Simulator's main idea. 
 So according to ch1ck3n, you win the game once you get the pizza scroll, which is inside the "Castle de Pizza". But you can get to the map in 18 seconds (ch1ck3n claims it is ten), and clicking through the wall should take about five seconds at minimum. Clicking the "~" door takes a second. So it should take at the minimum 18+5+1=24 seconds (or 16 if you're ch1ck3n). That's not a really fun game. Twenty-four seconds to beat it?! **PREPOSTEROUS!**
 We NEED to add more. How about the pizza scroll gives you a health bar? And clicking a book in the castle takes you through a hidden door into a fork in the path. You choose one, and the quest starts. The castle is a labyrinth. 
+-_Technodoggo_
