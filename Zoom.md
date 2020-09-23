@@ -1,0 +1,1 @@
+A zoom is an amazing software that allows us, developers, to chat with one another.
